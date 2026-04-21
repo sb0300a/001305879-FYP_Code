@@ -1,0 +1,2 @@
+TP,FP,FN,Precision,Recall,F1,FlaggedEvents,TotalEvents,WorkloadReduction,ChainsDetected,AvgChainLength
+15,70,1,0.1765,0.9375,0.297,85,1651,94.85,3,7.67
